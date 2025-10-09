@@ -43,14 +43,48 @@ main {
 }
 
 .main-container {
-    background-color: red;
     flex-wrap: wrap;
     gap: 1em;
 }
 
-.card {
+.card-container {
     width: calc((100% - 2em) / 3);
-    background-color: yellow;
-    
 }
+
+.card-container img {
+    width: 100%;
+}
+
+.card {
+    position: relative;
+}
+
+.label50, .label30 {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    background-color: red;
+    color: white;
+    padding: 5px;
+}
+
+
+.labelgreen {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    background-color: green;
+    color: white;
+    padding: 5px;
+}
+
+.different-labelgreen {
+    position: absolute;
+    bottom: 50px;
+    left: 0px;
+    background-color: green;
+    color: white;
+    padding: 5px;
+}
+
 
