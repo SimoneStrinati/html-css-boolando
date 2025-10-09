@@ -78,6 +78,22 @@ main {
     display: block;
 }
 
+.favourite {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    padding: 0 10px;
+}
+
+.card .favourite {
+    background-color: white;
+    font-size: 30px;  
+}
+
+.card:hover .favourite {
+    color: crimson;
+}
+
 .label50, .label30 {
     position: absolute;
     bottom: 80px;
