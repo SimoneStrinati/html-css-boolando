@@ -18,28 +18,28 @@ a {
 }
 
 header {
-    background-color: darkorange;
+    background-color: #ff6801;
     color: white;
 }
 
 .header-container {
     justify-content: space-between;
+    align-items: center;
+    padding: 1em;
 }
 
 .container {
     max-width: 900px;
     margin: 0 auto;
-    background-color: red;
 }
 
-.main-menu {
-    background-color: gold;
 
-}
-.logo {
-    background-color: gold;
+.logo img {
+    width: 10em;
 }
 
-.user-menu {
-    background-color: gold;
+.icon-heart {
+    
 }
+
+
