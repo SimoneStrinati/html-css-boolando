@@ -25,7 +25,7 @@ header {
 .header-container {
     justify-content: space-between;
     align-items: center;
-    padding: 1em;
+    padding: 1em 0;
 }
 
 .container {
@@ -38,8 +38,19 @@ header {
     width: 10em;
 }
 
-.icon-heart {
-    
+main {
+    margin-top: 50px;
 }
 
+.main-container {
+    background-color: red;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.card {
+    width: calc((100% - 2em) / 3);
+    background-color: yellow;
+    
+}
 
