@@ -59,9 +59,24 @@ main {
     position: relative;
 }
 
+.first-card-img {
+    display: block;
+}
+.second-card-img {
+    display: none;
+}
+
+.card:hover .first-card-img {
+    display: none;
+}
+
+.card:hover .second-card-img {
+    display: block;
+}
+
 .label50, .label30 {
     position: absolute;
-    bottom: 50px;
+    bottom: 80px;
     left: 0;
     background-color: red;
     color: white;
@@ -71,7 +86,7 @@ main {
 
 .labelgreen {
     position: absolute;
-    bottom: 50px;
+    bottom: 80px;
     left: 50px;
     background-color: green;
     color: white;
@@ -80,11 +95,12 @@ main {
 
 .different-labelgreen {
     position: absolute;
-    bottom: 50px;
+    bottom: 80px;
     left: 0px;
     background-color: green;
     color: white;
     padding: 5px;
 }
+
 
 
