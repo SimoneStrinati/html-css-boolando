@@ -20,6 +20,10 @@ a {
 header {
     background-color: #ff6801;
     color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    width: 100%;  
 }
 
 .header-container {
@@ -39,7 +43,7 @@ header {
 }
 
 main {
-    margin-top: 50px;
+    margin-top: 125px;
 }
 
 .main-container {
